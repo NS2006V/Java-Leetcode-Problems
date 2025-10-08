@@ -1,0 +1,166 @@
+1. Add Two integers
+
+class Solution {
+    public int sum(int num1, int num2) {
+        return num1 + num2;
+    }
+}
+
+2.  A number After Double reversal
+
+class Solution {
+    
+    public boolean isSameAfterReversals(int num) {
+    return num==0 || num%10!=0;
+    }
+}
+
+3. Minimum cuts to Divide a circle
+
+class Solution {
+    public int numberOfCuts(int n) {
+        if(n==1) return 0;
+        return n%2 > 0 ? n : n/2;
+    }
+}
+
+4. Divisor Game
+
+class Solution {
+    public boolean divisorGame(int n) {
+        if(n%2==0){
+            return true;
+        }else{
+            return false;
+        }
+    }
+}
+
+5.Nim game
+
+class Solution {
+    public boolean canWinNim(int n) {
+        if(n%4==0){
+            return false;
+        }else{
+            return true;
+        }
+    }
+}
+
+6. Add Digits
+
+class Solution {
+    public int addDigits(int num) {
+        int sum=0;
+        while(num>=10)
+        {
+            sum=0;
+            while(num>0)
+            {
+                int temp= num%10;
+                sum+=temp;
+                num/=10;
+            }
+            num=sum;
+        }
+        return num;
+    }
+}
+
+7. Count of matches in the tournament
+
+class Solution {
+    public int numberOfMatches(int n) {
+        return (n-1);
+    }
+}
+
+8. Smallest even multiple
+
+class Solution {
+    public int smallestEvenMultiple(int n) {
+        if(n%2==0)
+            return n*1;
+        else 
+            return n*2;
+
+        
+    }
+}
+
+9. Calculated Delay time of arrival
+
+class Solution {
+    public int findDelayedArrivalTime(int arrivalTime, int delayedTime) {
+        
+    }
+}
+
+ 10. 2485-Find the Pivot Integer
+
+
+class Solution {
+    public int pivotInteger(int n) {
+       int total = n * (n + 1) / 2;
+       int x = (int)Math.sqrt(total);
+       return x * x == total ? x : -1; 
+    }
+}
+
+11. 2600-K Items With the Maximum Sum
+ 
+class Solution {
+    public int kItemsWithMaximumSum(int numOnes, int numZeros, int numNegOnes, int k) {
+      int onesTaken = Math.min(k, numOnes);
+        k -= onesTaken; 
+        int zerosTaken = Math.min(k, numZeros);
+        k -= zerosTaken; 
+        int negOnesTaken = Math.min(k, numNegOnes);
+        return onesTaken - negOnesTaken;
+    }
+}
+
+12. 2549-Count Distinct Numbers on Board
+
+
+class Solution {
+    public int distinctIntegers(int n) {
+       if (n == 1) return 1; 
+        return n - 1; 
+    }
+}
+
+13. 2769-Find the Maximum Achievable Number
+
+class Solution {
+    public int theMaximumAchievableX(int num, int t) {
+       return num+2*t;
+    }
+}
+
+14. 2806-Accound Balance After Rounded Purchase
+
+
+class Solution {
+    public int accountBalanceAfterPurchase(int purchaseAmount) {
+         int roundedAmount = ((purchaseAmount + 5) / 10) * 10;
+        return 100 - roundedAmount;
+    }
+}
+
+15. 2582-Pass the Pillow
+
+
+
+class Solution {
+    public int passThePillow(int n, int time) {
+        int cycle = 2 * (n - 1);
+        int t = time % cycle;
+        if (t < n - 1) {
+            return 1 + t; 
+        } else {
+            return n - (t - (n - 1)); 
+        }
+    }
+}
